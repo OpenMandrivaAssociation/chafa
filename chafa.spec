@@ -3,8 +3,8 @@
 %define develname	%mklibname %{name} -d
 
 Name:		chafa
-Version:	1.18.2
-Release:	3
+Version:	1.18.3
+Release:	1
 Summary:	Image-to-text converter for terminal
 License:	LGPLv3+
 Group:		System/Libraries
